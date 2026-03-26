@@ -1,0 +1,77 @@
+.row:hover {
+  background: #fafaff;
+}
+
+.selected {
+  background: #f0f0ff;
+}
+
+.selected:hover {
+  background: #ebebff;
+}
+
+.row td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f5f5f5;
+  color: #333;
+}
+
+.nameCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.thumbnail {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: #f5f5f7;
+}
+
+.name {
+  font-weight: 600;
+  color: #1a1a2e;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+.category {
+  font-size: 11px;
+  color: #aaa;
+  margin-top: 2px;
+}
+
+.vendor {
+  font-weight: 600;
+}
+
+.rating {
+  color: #333;
+}
+
+.ratingLow {
+  color: #e53935;
+  font-weight: 600;
+}
+
+.moreBtn {
+  background: none;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.moreBtn:hover {
+  background: #f0f0f0;
+  color: #666;
+}

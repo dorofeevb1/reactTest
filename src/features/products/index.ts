@@ -1,0 +1,9 @@
+export { ProductsHeader } from './components/ProductsHeader';
+export { ProductsToolbar } from './components/ProductsToolbar';
+export { ProductsTable } from './components/ProductsTable';
+export { ProductsPagination } from './components/ProductsPagination';
+export { AddProductModal } from './components/AddProductModal';
+export { EditProductModal } from './components/EditProductModal';
+export { FilterPanel } from './components/FilterPanel';
+export { ConfirmDialog } from './components/ConfirmDialog';
+export { useProductsPage } from './hooks/useProductsPage';

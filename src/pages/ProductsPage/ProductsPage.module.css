@@ -1,0 +1,29 @@
+.page {
+  min-height: 100vh;
+  background: #f5f5f7;
+}
+
+.content {
+  padding: 24px 32px;
+}
+
+.empty {
+  text-align: center;
+  padding: 48px 16px;
+  color: #999;
+  font-size: 15px;
+}
+
+.retryBtn {
+  background: none;
+  border: none;
+  color: #4f46e5;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+.retryBtn:hover {
+  color: #3730a3;
+}
